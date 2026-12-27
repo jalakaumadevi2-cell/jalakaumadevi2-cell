@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,50:172554,100:2563EB&amp;height=190&amp;section=header&amp;text=JALAKA%20UMADEVI&amp;fontSize=46&amp;fontColor=FFFFFF&amp;fontAlignY=42&amp;desc=ARTIFICIAL%20INTELLIGENCE%20%26%20MACHINE%20LEARNING&amp;descSize=13&amp;descAlignY=64" width="100%" alt="Jalaka Umadevi profile header" />
+
+![Jalaka Umadevi](https://capsule-render.vercel.app/api?type=waving&color=0B1220,172554,2563EB&height=190&section=header&text=JALAKA%20UMADEVI&fontSize=46&fontColor=FFFFFF&fontAlignY=42&desc=ARTIFICIAL%20INTELLIGENCE%20AND%20MACHINE%20LEARNING&descSize=13&descAlignY=64)
+
 
 # Jalaka Umadevi
 
