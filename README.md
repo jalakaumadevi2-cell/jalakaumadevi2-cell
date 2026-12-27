@@ -2,7 +2,9 @@
 <div align="center">
 
 
-![Jalaka Umadevi](https://capsule-render.vercel.app/api?type=waving&color=0B1220,172554,2563EB&height=190&section=header&text=JALAKA%20UMADEVI&fontSize=46&fontColor=FFFFFF&fontAlignY=42&desc=ARTIFICIAL%20INTELLIGENCE%20AND%20MACHINE%20LEARNING&descSize=13&descAlignY=64)
+
+![Jalaka Umadevi](https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:2563EB,100:60A5FA&height=190&section=header&text=JALAKA%20UMADEVI&fontSize=46&fontColor=FFFFFF&fontAlignY=42)
+
 
 
 # Jalaka Umadevi
