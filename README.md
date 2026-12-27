@@ -1,75 +1,94 @@
 
-# Jalaka Uma
+<div align="center">
+
+# JALAKA UMA
 
 ### B.Tech Student | Artificial Intelligence & Machine Learning
 
-I am an undergraduate student specializing in Artificial Intelligence and Machine Learning, interested in building practical applications using AI and modern web technologies.
+Building practical projects with Artificial Intelligence and modern web technologies.
 
-I enjoy exploring new technologies, solving problems, and turning ideas into useful projects. I am currently strengthening my programming, data structures, and full-stack development skills.
+[GitHub](https://github.com/jalakaumadevi2-cell) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/umadevi-jalaka-8aa671380) &nbsp; | &nbsp; [Email](mailto:jalakaumadevi2@gmail.com)
+
+</div>
+
+---
+
+## About Me
+
+I am a B.Tech student specializing in Artificial Intelligence and Machine Learning, passionate about exploring emerging technologies and developing innovative solutions.
+
+I enjoy working on AI-powered applications, learning full-stack development, and solving programming challenges. My focus is on continuously improving my technical skills and building projects that solve real-world problems.
 
 ## Technical Skills
 
-**Programming:** Java, Python, JavaScript
+**Programming Languages**
 
-**Web Development:** HTML, CSS, React.js, Node.js, Express.js
+Java | Python | JavaScript
 
-**Databases:** SQL, MongoDB
+**Web Technologies**
 
-**AI & Machine Learning:** NumPy, Pandas, Scikit-learn, Generative AI
+HTML | CSS | React.js | Node.js | Express.js
 
-**Tools:** Git, GitHub, Streamlit
+**AI & Machine Learning**
+
+Generative AI | NumPy | Pandas | Scikit-learn
+
+**Databases & Tools**
+
+MongoDB | SQL | Git | GitHub | Streamlit
 
 ## Projects
 
-### Twiggy Genie — AI-Powered Restaurant Assistant
+### Twiggy Genie
+**AI-Powered Restaurant Assistant**
 
-An AI-powered restaurant assistant designed to help users explore restaurants, discover dishes, and interact with food-related services through a conversational interface.
+An intelligent restaurant assistant that helps users discover restaurants, explore dishes, and interact with food-related services through a conversational AI experience. The application combines a web interface with backend services and AI integration.
 
 **Technologies:** React.js, Node.js, Express.js, MongoDB, AI Integration
 
-[Live Demo](https://twiggy-genie-five-murex.vercel.app/) | [Source Code](https://github.com/jalakaumadevi2-cell/twiggy-genie)
+[Live Application](https://twiggy-genie-five-murex.vercel.app/) | [GitHub Repository](https://github.com/jalakaumadevi2-cell/twiggy-genie)
 
-### LearnMate — AI-Powered Learning Assistant
+### LearnMate
+**AI-Powered Learning Assistant**
 
-A learning assistant designed to support students with AI-powered educational interactions. It brings together learning support and interactive features to make studying more engaging.
+An educational assistant designed to make learning more interactive. It supports students through AI-powered learning features and provides an engaging platform for exploring academic topics.
 
 **Technologies:** Python, Streamlit, Django, Gemini API
 
-### VoxMate — Multilingual Voice Assistant
+### VoxMate
+**Multilingual Voice Assistant**
 
-A voice-based assistant designed to support interactions in Telugu, Hindi, and English, making voice technology more accessible to multilingual users.
+A voice-based assistant designed to support communication in Telugu, Hindi, and English. The project explores multilingual voice interactions and the use of AI to make voice technology more accessible.
 
 **Technologies:** Python, AI, Speech Processing
 
-[Source Code](https://github.com/jalakaumadevi2-cell/VoxMate)
+[GitHub Repository](https://github.com/jalakaumadevi2-cell/VoxMate)
 
-### AquaWise — Water Awareness Project
+### AquaWise
+**Water Awareness Project**
 
-A collaborative project focused on promoting water awareness through a technology-based solution.
+A collaborative project focused on water awareness and promoting responsible water usage through a technology-based solution.
 
-### VYRA — Personal Safety Application
+### VYRA
+**Personal Safety Application**
 
-A safety-focused application designed to provide location-based features and support users through an interactive interface.
+A safety-focused application designed around location-based features to support users with an interactive and accessible interface.
 
 **Technologies:** Supabase, PostgreSQL, Leaflet
 
-## Certifications & Learning
+## Certifications
 
 - Oracle Cloud — Agentic AI Foundations Associate
 - IBM SkillsBuild — AI Fundamentals
 - Microsoft AI Learning Badges
-- Google Cloud — Generative AI Learning
+- Google Cloud — Generative AI
 - AWS — Machine Learning Fundamentals
 - HackerRank — Java Basic
 
-## Connect With Me
-
-**Email:** [jalakaumadevi2@gmail.com](mailto:jalakaumadevi2@gmail.com)
-
-**LinkedIn:** [Connect with me](https://www.linkedin.com/in/umadevi-jalaka-8aa671380)
-
-**GitHub:** [View my repositories](https://github.com/jalakaumadevi2-cell)
-
 ---
 
-*Continuously learning, building, and exploring Artificial Intelligence and software development.*
+<div align="center">
+
+**Learning | Building | Exploring AI & Technology**
+
+</div>
