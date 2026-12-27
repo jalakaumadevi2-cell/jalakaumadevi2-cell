@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:172554,100:2563EB&height=190&section=header&text=JALAKA%20UMADEVI&fontSize=46&fontColor=FFFFFF&fontAlignY=42&desc=ARTIFICIAL%20INTELLIGENCE%20%26%20MACHINE%20LEARNING&descSize=13&descAlignY=64" width="100%" alt="Jalaka Umadevi profile header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,50:172554,100:2563EB&amp;height=190&amp;section=header&amp;text=JALAKA%20UMADEVI&amp;fontSize=46&amp;fontColor=FFFFFF&amp;fontAlignY=42&amp;desc=ARTIFICIAL%20INTELLIGENCE%20%26%20MACHINE%20LEARNING&amp;descSize=13&amp;descAlignY=64" width="100%" alt="Jalaka Umadevi profile header" />
 
 # Jalaka Umadevi
 
-**B.Tech Student | Artificial Intelligence & Machine Learning**
+**B.Tech Student | Artificial Intelligence &amp; Machine Learning**
 
 Interested in developing intelligent applications and practical solutions using Artificial Intelligence and modern web technologies.
 
@@ -21,11 +21,11 @@ I am a B.Tech student specializing in Artificial Intelligence and Machine Learni
 
 I enjoy transforming ideas into functional applications, exploring new technologies and building solutions that combine AI capabilities with modern software development.
 
-**Areas of Interest**
+My current focus includes:
 
 - Artificial Intelligence and Machine Learning
 - Generative AI and Agentic AI
-- Backend Development and REST APIs
+- Backend Development and REST API Design
 - Full-Stack Application Development
 - Data Structures and Algorithms
 - Database Management Systems
